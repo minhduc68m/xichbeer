@@ -117,37 +117,6 @@ window.XICH_GALLERY = {
   },
   "combo": {
     "label": "Combo",
-    "items": [
-      {
-        "t": "assets/img/combo/thumb/c01.webp",
-        "f": "assets/img/combo/full/c01.webp",
-        "a": "Menu Combo Xích Beer – trang 1"
-      },
-      {
-        "t": "assets/img/combo/thumb/c02.webp",
-        "f": "assets/img/combo/full/c02.webp",
-        "a": "Menu Combo Xích Beer – trang 2"
-      },
-      {
-        "t": "assets/img/combo/thumb/c03.webp",
-        "f": "assets/img/combo/full/c03.webp",
-        "a": "Menu Combo Xích Beer – trang 3"
-      },
-      {
-        "t": "assets/img/combo/thumb/c04.webp",
-        "f": "assets/img/combo/full/c04.webp",
-        "a": "Menu Combo Xích Beer – trang 4"
-      },
-      {
-        "t": "assets/img/combo/thumb/c05.webp",
-        "f": "assets/img/combo/full/c05.webp",
-        "a": "Menu Combo Xích Beer – trang 5"
-      },
-      {
-        "t": "assets/img/combo/thumb/c06.webp",
-        "f": "assets/img/combo/full/c06.webp",
-        "a": "Menu Combo Xích Beer – trang 6"
-      }
-    ]
+    "items": []
   }
 };
