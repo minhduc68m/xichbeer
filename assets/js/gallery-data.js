@@ -157,11 +157,6 @@ window.XICH_GALLERY = {
         "t": "assets/img/combo/thumb/c08.webp",
         "f": "assets/img/combo/full/c08.webp",
         "a": "Menu Combo Xích Beer – trang 8"
-      },
-      {
-        "t": "assets/img/combo/thumb/c09.webp",
-        "f": "assets/img/combo/full/c09.webp",
-        "a": "Menu Combo Xích Beer – trang 9"
       }
     ]
   }
